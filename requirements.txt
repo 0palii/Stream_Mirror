@@ -1,0 +1,40 @@
+# Runtime dependencies for StreamMirror
+# Python 3.10, CUDA 12.1
+#
+# Install PyTorch separately first:
+#   pip install torch==2.1.2+cu121 torchvision==0.16.2+cu121 \
+#       --index-url https://download.pytorch.org/whl/cu121
+#
+# Then:
+#   pip install -r requirements.txt
+
+# ── Core inference ────────────────────────────────────────────────────────────
+torch==2.1.2+cu121
+torchvision==0.16.2+cu121
+diffusers==0.24.0
+transformers==4.33.3
+accelerate==0.21.0
+safetensors==0.7.0
+xformers==0.0.22.post7
+streamdiffusion==0.1.1
+
+# ── Web server & streaming ────────────────────────────────────────────────────
+flask==3.1.3
+
+# ── Image processing ──────────────────────────────────────────────────────────
+opencv-python==4.13.0.92
+pillow==12.1.1
+numpy==1.26.4
+
+# ── MediaPipe (gesture + face tracking) ──────────────────────────────────────
+mediapipe==0.10.33
+
+# ── VRM 3D face mask (optional — system runs without these) ──────────────────
+pyrender==0.1.45
+trimesh==4.11.5
+pygltflib==1.16.5
+PyOpenGL==3.1.0
+pyglet==2.1.14
+
+# ── Thesis figure generation (plot_thesis.py only) ────────────────────────────
+matplotlib==3.10.8

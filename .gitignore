@@ -1,0 +1,43 @@
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ─────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── SD / AI model weights (large binary files — download separately) ─────────
+models/*.safetensors
+models/*.ckpt
+models/*.pt
+models/*.bin
+taesd/diffusion_pytorch_model.safetensors
+
+# ── MediaPipe task files (download separately) ───────────────────────────────
+models/*.task
+models/*.tflite
+
+# ── VRM model file (obtain your own character) ───────────────────────────────
+reference/*.vrm
+
+# ── Runtime outputs ──────────────────────────────────────────────────────────
+frame_log*.csv
+fig_temporal.png
+fig_fps.png
+
+# ── OS / Editor ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
